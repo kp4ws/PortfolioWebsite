@@ -5,7 +5,7 @@ core_tags: ["Unity", "C#", "Procedural Generation"]
 weight: 4
 github: "https://github.com/kp4ws/ProceduralTerrain"
 link: "https://kentpawson123.medium.com/procedural-generation-implementation-d9472d053cef"
-tags: ["Unity", "C#", "Procedural Generation", "3D Rendering", "Technical Writing"]
+tags: ["Unity", "csharp", "Procedural Generation", "3D Rendering", "Technical Writing"]
 features:
   - "Procedural 3D landscapes: generates terrain geometry dynamically inside a Unity scene"
   - "Interactive demonstration: accompanies a detailed technical blog post exploring procedural generation techniques"
