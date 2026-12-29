@@ -297,19 +297,23 @@ ABOUT STYLES (HERO)
 
 .hero-tagline {
   font-size: 2.2rem;
-  line-height: 1.5;
-  margin-bottom: 2rem;
+  line-height: 1.45;
+  max-width: 48ch;
+  margin: 0 auto 2rem;
   font-weight: 400;
   color: #f2f2f2;
+  text-wrap: balance;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 .hero-subtext {
   font-size: 1.8rem;
   color: #d0d0d0;
-  margin-bottom: 4rem;
+  max-width: 58ch;
+  margin: 0 auto 4rem;
   font-weight: 300;
   line-height: 1.6;
+  text-wrap: pretty;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
 
@@ -370,6 +374,11 @@ ABOUT STYLES (HERO)
     background: rgba(13, 13, 13, 0.45);
     padding: 3rem;
     border-radius: 2.5rem;
+  }
+
+  .hero-tagline,
+  .hero-subtext {
+    margin-left: 0;
   }
 
   .hero-image-container {

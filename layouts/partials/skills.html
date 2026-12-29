@@ -44,6 +44,16 @@
       </div>
     </div>
 
+    <!-- Hardware -->
+    <div class="skill-category-card">
+      <h4>Hardware, Systems & Tools</h4>
+      <div class="skill-badges">
+        {{ range .Site.Data.skills.hardware }}
+        <img src="{{ .badge }}" alt="{{ .name }}" title="{{ .name }}" />
+        {{ end }}
+      </div>
+    </div>
+
     <!-- Version Control -->
     <div class="skill-category-card">
       <h4>Version Control & Collaboration</h4>

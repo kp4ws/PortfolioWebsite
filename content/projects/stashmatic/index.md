@@ -2,11 +2,11 @@
 title: "Stashmatic"
 subtitle: "Full-Stack Web App (In Progress)"
 core_tags: ["Next.js", "FastAPI", "PostgreSQL"]
-weight: 2
+weight: 3
 github: "https://github.com/kp4ws/Stashmatic"
 tags: ["Next.js", "TypeScript", "Tailwind CSS", "FastAPI", "Python", "PostgreSQL", "SQLAlchemy", "JWT"]
 features:
-  - "Structured build logic: category-baseed UI for essential gear requirements)"
+  - "Structured build logic: category-based UI for essential gear requirements"
   - "Smart inventory management: track what you own and integrate seamlessly into trips"
   - "Dynamic weight analysis: provides instant feedback on weight"
   - "Shareable trips: unique shareable links and export options"

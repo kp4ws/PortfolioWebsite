@@ -1,7 +1,7 @@
 ---
-title: "Full-Stack Developer and Project Manager"
+title: "Project Manager and Developer"
 type: "experience"
-position: "Full-Stack Developer and Project Manager"
+position: "Project Manager and Developer"
 company: "AvanTech Inc"
 location: "Calgary, AB"
 start: "Jun 2021"

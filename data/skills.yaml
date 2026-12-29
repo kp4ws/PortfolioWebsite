@@ -4,7 +4,7 @@ languages:
   - name: C++
     badge: "https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"
   - name: C#
-    badge: "https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"
+    badge: "https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"
   - name: Python
     badge: "https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"
   - name: Java
@@ -16,21 +16,27 @@ languages:
   - name: HTML5
     badge: "https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"
   - name: CSS
-    badge: "https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"
+    badge: "https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white"
   - name: SQL
-    badge: "https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white"
+    badge: "https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logoColor=white"
 
 frameworks:
   - name: ASP.NET
     badge: "https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"
   - name: FastAPI
     badge: "https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"
+  - name: Next.js
+    badge: "https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"
+  - name: PyTorch
+    badge: "https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"
+  - name: Plotly
+    badge: "https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"
   - name: React
     badge: "https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"
   - name: Node.js
     badge: "https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"
-  - name: PyQt6
-    badge: "https://img.shields.io/badge/PyQt6-EE2C2C?style=for-the-badge&logo=python&logoColor=white"
+  - name: PySide6
+    badge: "https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white"
   - name: NumPy
     badge: "https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"
   - name: Pandas
@@ -39,8 +45,6 @@ frameworks:
     badge: "https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"
   - name: PySerial
     badge: "https://img.shields.io/badge/PySerial-3776AB?style=for-the-badge&logo=python&logoColor=white"
-  - name: openpyxl
-    badge: "https://img.shields.io/badge/openpyxl-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"
 
 databases:
   - name: SQL Server
@@ -59,6 +63,20 @@ tools:
     badge: "https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"
   - name: Unreal Engine
     badge: "https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unreal-engine&logoColor=white"
+
+hardware:
+  - name: Linux
+    badge: "https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"
+  - name: UART
+    badge: "https://img.shields.io/badge/UART-2F4F4F?style=for-the-badge&logoColor=white"
+  - name: FPGA
+    badge: "https://img.shields.io/badge/FPGA-7A1F5C?style=for-the-badge&logoColor=white"
+  - name: ESP32
+    badge: "https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logoColor=white"
+  - name: Arduino
+    badge: "https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white"
+  - name: 3D Printing
+    badge: "https://img.shields.io/badge/3D_Printing-263238?style=for-the-badge&logoColor=white"
 
 version_control:
   - name: Git
