@@ -1,6 +1,6 @@
 ---
 title: "GitRecover"
-subtitle: "Local AI Desktop App (CSCI 490 Capstone)"
+subtitle: "Desktop App with Local LLM"
 core_tags: ["Python", "PySide6", "llama.cpp"]
 weight: 2
 github: "https://github.com/kp4ws/GitRecover"

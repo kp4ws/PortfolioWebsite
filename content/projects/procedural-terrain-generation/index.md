@@ -14,4 +14,4 @@ tech_stack:
   Language: "C#"
   Domain: "Procedural generation, 3D landscapes"
 ---
-A project developed to explore and demonstrate Procedural Terrain Generation techniques. It features a Unity scene that procedurally generates a 3D landscape and serves as the practical implementation for a detailed technical blog post on Emerging Trends in technology.
+A project developed to explore and demonstrate Procedural Terrain Generation techniques. It features a Unity scene that procedurally generates a 3D landscape and serves as the practical implementation for a detailed technical blog post on emerging trends in technology.
